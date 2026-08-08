@@ -1,0 +1,9 @@
+# Ignore virtual environment
+venv/
+
+# Ignore python cache
+__pycache__/
+
+# IGNORE VAULT DATA AND KEYS (CRITICAL!)
+vault.json
+salt.key
